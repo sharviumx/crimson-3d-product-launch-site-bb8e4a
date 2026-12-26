@@ -1,0 +1,23 @@
+{
+  "name": "Crimson 3D Product Launch Site",
+  "tagline": "A 3d product launch built locally with SharviumX.",
+  "accent": "#e11d48",
+  "cta": "Get started",
+  "request": "Build a crimson 3D product launch site for Vishnia",
+  "template": {
+    "slug": "launch3d",
+    "label": "3D Product Launch",
+    "description": "Full-scale WebGL launch site with orbital core, specs, timeline and conversion CTA.",
+    "keywords": [
+      "3d",
+      "launch",
+      "product",
+      "website",
+      "hero",
+      "landing",
+      "futuristic",
+      "game"
+    ],
+    "is3D": true
+  }
+}
